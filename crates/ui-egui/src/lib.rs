@@ -2385,6 +2385,9 @@ impl CraftApp {
                 if let Some(error) = error {
                     self.log(true, error.clone());
                     self.toast(error, true);
+                } else {
+                    // `missing_key` is read with the backends.
+                    self.refresh_backends();
                 }
             }
             Done::ModelsListed { slot, seq, result } => model_pick::listed(self, &slot, seq, result),

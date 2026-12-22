@@ -3009,6 +3009,10 @@ Gaps found while using the app for real projects.
       couldn't be opened, so Simple mode never showed them (#3104). "Show {n} more" unfolds them in
       place and "Show fewer" folds them back, by keyboard or click
       — claimed: tanish2k09, branch bugfix/r2.9-open-questions-show-all
+- [x] `build-activity.log`'s lines had UTC times with nothing on the line saying so, so they looked
+      wrong to anyone outside UTC (#1206, first point). Times are now the computer's local time:
+      each run's header gives the date and the offset from UTC, and a line says when it changes
+      — claimed: tanish2k09, branch bugfix/r2.9-activity-log-local-time
 
 ### R2.10 Pinned builds
 Owner: maintainers · Status: in progress
